@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#06295e">
+<title>Stanleys Aqua Fresh | Water delivery in Gachie, Rwaka, Runda and Westlands</title>
+<meta name="description" content="Order 5L, 10L and 20L water refills, bowser loads and event water in Gachie, Rwaka, Runda and Westlands. Send an enquiry and get a quote on WhatsApp.">
+<link rel="canonical" href="https://www.stanleysaquafresh.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Stanleys Aqua Fresh: clean water, delivered">
+<meta property="og:description" content="Refills, bowser loads and event water in Gachie, Rwaka, Runda and Westlands. Quote on WhatsApp.">
+<meta property="og:url" content="https://www.stanleysaquafresh.com/">
+<meta property="og:image" content="https://www.stanleysaquafresh.com/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Stanleys Aqua Fresh","url":"https://www.stanleysaquafresh.com/",
+ "image":"https://www.stanleysaquafresh.com/og-image.jpg","telephone":["+254721796973","+254718949890"],
+ "description":"Water refills, bowser loads and event water delivery.",
+ "areaServed":[{"@type":"Place","name":"Gachie"},{"@type":"Place","name":"Rwaka"},{"@type":"Place","name":"Runda"},{"@type":"Place","name":"Westlands"}]}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config = {
+  darkMode: "media",
+  theme: { extend: {
+    colors: { ink:"#0a1f33", brand:"#0a4aa6", deep:"#06295e", aqua:"#13a3c8", gold:"#f6b92c", leaf:"#22a559", edge:"#d6e5ee", night:"#06121d", card:"#0d2031", line:"#1d374c", field:"#0a1a29" },
+    fontFamily: { display:['Fraunces','ui-serif','Georgia','serif'], sans:['"Plus Jakarta Sans"','system-ui','-apple-system','"Segoe UI"','Roboto','sans-serif'] },
+    keyframes: {
+      rip:{ "0%":{transform:"scale(.4)",opacity:".35"}, "100%":{transform:"scale(3.4)",opacity:"0"} },
+      drift:{ to:{transform:"translateX(-50%)"} },
+      float:{ "0%,100%":{transform:"translateY(0)"}, "50%":{transform:"translateY(-10px)"} },
+      shine:{ to:{transform:"translateX(520%) skewX(-20deg)"} }
+    },
+    animation: { rip:"rip 9s ease-out infinite", drift:"drift 22s linear infinite", "drift-slow":"drift 38s linear infinite", float:"float 6s ease-in-out infinite", shine:"shine 3.2s ease-in-out infinite" }
+  } }
+};
+</script>
+<style type="text/tailwindcss">
+@layer components {
+  .lbl{@apply mb-1.5 mt-5 block text-sm font-semibold}
+  .fld{@apply min-h-[52px] w-full rounded-xl border-[1.5px] border-edge bg-slate-50 px-3.5 py-3 text-base text-ink transition placeholder:text-slate-400 focus:border-aqua focus:bg-white focus:outline-none focus:ring-4 focus:ring-aqua/25 dark:border-line dark:bg-field dark:text-sky-50 dark:focus:bg-card}
+  .row{@apply flex items-center justify-between gap-3 rounded-2xl border-[1.5px] border-edge bg-slate-50 py-2.5 pl-4 pr-3 dark:border-line dark:bg-field}
+  .stp{@apply h-11 w-11 rounded-xl border-[1.5px] border-edge bg-white text-2xl leading-none text-brand active:bg-slate-100 dark:border-line dark:bg-card dark:text-sky-300}
+  .qty{@apply h-11 w-14 rounded-xl border-0 bg-white text-center font-bold text-ink [appearance:textfield] focus:outline-none focus:ring-4 focus:ring-aqua/25 dark:bg-card dark:text-sky-50 [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none}
+  .card{@apply rounded-3xl border border-edge bg-white shadow-lg shadow-deep/10 dark:border-line dark:bg-card}
+  .chip{@apply rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-sm backdrop-blur}
+  .h2{@apply font-display text-3xl font-semibold tracking-tight md:text-4xl}
+  .mut{@apply text-slate-600 dark:text-slate-400}
+  .btn{@apply relative inline-flex min-h-[52px] items-center justify-center overflow-hidden rounded-2xl px-7 py-3 text-base font-extrabold transition active:translate-y-px focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-aqua}
+  .gold{@apply bg-gradient-to-b from-[#ffd36a] to-gold text-[#1d1500] shadow-lg shadow-gold/40}
+  .pill{@apply rounded-full bg-sky-100 px-3 py-1 text-brand dark:bg-field dark:text-sky-300}
+  .tick{@apply mb-3 grid h-10 w-10 place-items-center rounded-full bg-leaf}
+  .q{@apply rounded-3xl border border-edge bg-white shadow-lg shadow-deep/10 dark:border-line dark:bg-card p-5}
+  .qs{@apply flex cursor-pointer items-center justify-between gap-4 font-semibold}
+  .plus{@apply text-2xl leading-none text-aqua transition}
+  .area{@apply rounded-3xl border border-edge bg-white shadow-lg shadow-deep/10 dark:border-line dark:bg-card p-5 text-left transition hover:-translate-y-1 hover:border-aqua}
+  .prod{@apply rounded-3xl border border-edge bg-white shadow-lg shadow-deep/10 dark:border-line dark:bg-card overflow-hidden transition hover:-translate-y-1 hover:shadow-2xl}
+  .pic{@apply grid h-44 place-items-center overflow-hidden bg-gradient-to-br from-sky-100 to-white dark:from-field dark:to-card}
+}
+</style>
+<style>
+.rv{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+summary::-webkit-details-marker{display:none}
+details[open] .plus{transform:rotate(45deg)}
+</style>
+<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+
+<body class="bg-slate-100 pb-20 font-sans text-base text-ink antialiased dark:bg-night dark:text-sky-50 md:pb-0">
+
+<!-- HERO -->
+<div class="relative overflow-hidden bg-gradient-to-br from-brand via-deep to-[#041a3d] pt-[env(safe-area-inset-top)] text-white">
+  <svg class="pointer-events-none absolute -right-32 -top-16 h-[520px] w-[520px] lg:right-10 lg:h-[760px] lg:w-[760px]" viewBox="0 0 400 400" fill="none" stroke="#fff" stroke-width="1.2" aria-hidden="true">
+    <circle cx="200" cy="200" r="60" class="origin-center animate-rip opacity-0 motion-reduce:animate-none"/>
+    <circle cx="200" cy="200" r="60" class="origin-center animate-rip opacity-0 [animation-delay:3s] motion-reduce:animate-none"/>
+    <circle cx="200" cy="200" r="60" class="origin-center animate-rip opacity-0 [animation-delay:6s] motion-reduce:animate-none"/>
+  </svg>
+  <div class="relative mx-auto w-full max-w-6xl px-5 sm:px-8">
+    <header class="flex items-center justify-between py-5">
+      <a href="#top" class="flex items-center gap-2.5 text-lg font-bold tracking-tight sm:text-xl" aria-label="Stanleys Aqua Fresh home">
+        <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 9C32 9 17 27 17 38a15 15 0 0030 0C47 27 32 9 32 9z" fill="#5fd3ee"/><path d="M24 39a8 8 0 008 8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M40 14c7-1 10 3 10 3s-3 6-10 5z" fill="#4ade80"/></svg>
+        <span>Stanleys <span class="font-medium text-[#7fdcf2]">Aqua Fresh</span></span>
+      </a>
+      <div class="flex items-center gap-2">
+        <a href="tel:+254721796973" data-track="call" class="chip hidden sm:inline-block">0721 796 973</a>
+        <button id="lang" type="button" aria-label="Change language" class="chip focus-visible:outline focus-visible:outline-2 focus-visible:outline-aqua">Kiswahili</button>
+      </div>
+    </header>
+
+    <section id="top" class="grid items-end gap-8 pb-28 pt-8 md:pb-32 md:pt-12 lg:grid-cols-[1.15fr_.85fr] lg:pb-40 lg:pt-16">
+      <div>
+        <p class="mb-4 inline-flex items-center gap-2 text-sm font-semibold text-[#7fdcf2]"><span class="h-1.5 w-1.5 rounded-full bg-[#4ade80]"></span>Pure &middot; Fresh &middot; Trusted</p>
+        <h1 data-i="h1" class="max-w-[15ch] font-display text-[2.5rem] font-semibold leading-[1.03] tracking-tight sm:text-5xl md:max-w-[17ch] lg:text-[3.6rem]">Clean water, delivered to your gate.</h1>
+        <p data-i="lead" class="mt-5 max-w-xl text-base text-white/80 md:text-lg">Tell us how much water you need. We reply on WhatsApp with a quote, usually within minutes in the daytime.</p>
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href="#quote" data-i="cta1" data-track="hero_quote" class="btn gold">Get a quote</a>
+          <a href="https://wa.me/254721796973" data-wa data-track="wa_click" class="btn border border-white/30 bg-white/10 backdrop-blur">WhatsApp us</a>
+        </div>
+        <ul class="mt-7 flex flex-wrap gap-2" aria-label="Areas we deliver to">
+          <li class="chip">Gachie</li><li class="chip">Rwaka</li><li class="chip">Runda</li><li class="chip">Westlands</li>
+        </ul>
+      </div>
+      <div class="hidden justify-self-end lg:block">
+        <img src="img/worker.webp" width="372" height="310" alt="Stanleys Aqua Fresh team member carrying a 20 litre water jug" class="w-[360px] animate-float rounded-[2rem] shadow-2xl shadow-black/40 ring-1 ring-white/30 motion-reduce:animate-none" fetchpriority="high">
+      </div>
+    </section>
+  </div>
+
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 overflow-hidden leading-[0]" aria-hidden="true">
+    <svg viewBox="0 0 2880 80" preserveAspectRatio="none" class="absolute bottom-0 h-14 w-[200%] animate-drift-slow fill-aqua/35 motion-reduce:animate-none md:h-20"><path d="M0 40Q180 0 360 40T720 40T1080 40T1440 40T1800 40T2160 40T2520 40T2880 40V80H0Z"/></svg>
+    <svg viewBox="0 0 2880 80" preserveAspectRatio="none" class="relative h-12 w-[200%] animate-drift fill-slate-100 motion-reduce:animate-none dark:fill-night md:h-16"><path d="M0 48Q180 8 360 48T720 48T1080 48T1440 48T1800 48T2160 48T2520 48T2880 48V80H0Z"/></svg>
+  </div>
+</div>
+
+<main class="mx-auto w-full max-w-6xl px-5 sm:px-8">
+
+  <!-- 3 STEPS -->
+  <ol class="relative -mt-4 mb-6 grid gap-2 md:-mt-6 md:grid-cols-3 md:gap-4">
+    <li class="card rv flex items-center gap-3 px-4 py-2.5 md:flex-col md:items-start md:p-5"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-gradient-to-br from-aqua to-brand text-sm font-bold text-white">1</span><span data-i="s1" class="text-[0.95rem] md:text-base">Send your enquiry below. It takes a minute.</span></li>
+    <li class="card rv flex items-center gap-3 px-4 py-2.5 [transition-delay:.1s] md:flex-col md:items-start md:p-5"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-gradient-to-br from-aqua to-brand text-sm font-bold text-white">2</span><span data-i="s2" class="text-[0.95rem] md:text-base">We reply on WhatsApp with the price and delivery fee.</span></li>
+    <li class="card rv flex items-center gap-3 px-4 py-2.5 [transition-delay:.2s] md:flex-col md:items-start md:p-5"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-gradient-to-br from-aqua to-brand text-sm font-bold text-white">3</span><span data-i="s3" class="text-[0.95rem] md:text-base">You approve and pay by M-Pesa Till. We deliver.</span></li>
+  </ol>
+
+  <!-- ENQUIRY FORM (2 steps) -->
+  <form id="quote" novalidate class="card relative mx-auto mb-16 max-w-3xl scroll-mt-4 p-5 shadow-xl sm:p-7 md:p-9">
+    <div class="flex items-center justify-between gap-3">
+      <h2 data-i="fh" class="h2">Get a quote</h2>
+      <span id="plabel" class="mut shrink-0 rounded-full bg-slate-100 px-3 py-1 text-xs font-bold dark:bg-field">1 of 2</span>
+    </div>
+    <p data-i="fsub" class="mut mt-1 text-sm md:text-base">No payment now. Prices come with your quote.</p>
+    <div class="mt-4 grid grid-cols-2 gap-2" aria-hidden="true"><span id="b1" class="h-1.5 rounded-full bg-aqua"></span><span id="b2" class="h-1.5 rounded-full bg-edge dark:bg-line"></span></div>
+
+    <div data-panel="1">
+      <fieldset class="mt-5">
+        <legend data-i="need" class="mb-2 text-sm font-semibold">What do you need?</legend>
+        <div class="grid gap-3 sm:grid-cols-2">
+          <div class="row"><span class="font-semibold leading-tight">20L refill<small data-i="jugs" class="mut block text-xs font-normal">number of jugs</small></span>
+            <div class="flex items-center gap-1"><button type="button" class="stp" data-target="q20" data-step="-1" aria-label="Decrease 20L jugs">&minus;</button><input id="q20" type="number" inputmode="numeric" min="0" max="200" placeholder="0" aria-label="20L jugs" class="qty"><button type="button" class="stp" data-target="q20" data-step="1" aria-label="Increase 20L jugs">+</button></div></div>
+          <div class="row"><span class="font-semibold leading-tight">10L refill<small data-i="jugs" class="mut block text-xs font-normal">number of jugs</small></span>
+            <div class="flex items-center gap-1"><button type="button" class="stp" data-target="q10" data-step="-1" aria-label="Decrease 10L jugs">&minus;</button><input id="q10" type="number" inputmode="numeric" min="0" max="200" placeholder="0" aria-label="10L jugs" class="qty"><button type="button" class="stp" data-target="q10" data-step="1" aria-label="Increase 10L jugs">+</button></div></div>
+          <div class="row"><span class="font-semibold leading-tight">5L refill<small data-i="jugs" class="mut block text-xs font-normal">number of jugs</small></span>
+            <div class="flex items-center gap-1"><button type="button" class="stp" data-target="q5" data-step="-1" aria-label="Decrease 5L jugs">&minus;</button><input id="q5" type="number" inputmode="numeric" min="0" max="200" placeholder="0" aria-label="5L jugs" class="qty"><button type="button" class="stp" data-target="q5" data-step="1" aria-label="Increase 5L jugs">+</button></div></div>
+          <div class="row"><span class="font-semibold leading-tight"><span data-i="bowser">Bowser load</span><small data-i="litres" class="mut block text-xs font-normal">total litres</small></span>
+            <div class="flex items-center gap-1"><button type="button" class="stp" data-target="qb" data-step="-1" aria-label="Decrease bowser litres">&minus;</button><input id="qb" type="number" inputmode="numeric" min="0" step="500" placeholder="0" aria-label="Bowser litres" class="qty"><button type="button" class="stp" data-target="qb" data-step="1" aria-label="Increase bowser litres">+</button></div></div>
+        </div>
+      </fieldset>
+      <label for="event" data-i="event" class="lbl">Event water or other sizes (optional)</label>
+      <input id="event" name="event" placeholder="Wedding, ruracio, graduation, or 500ml and 1L. Add date and guests" class="fld">
+      <div id="err1" role="alert" class="mt-3 min-h-[1.25rem] text-sm font-semibold text-red-700 dark:text-red-300"></div>
+      <button type="button" id="next" data-i="next" class="btn gold mt-2 w-full md:w-auto md:px-14">Next</button>
+    </div>
+
+    <div data-panel="2" hidden>
+      <div class="grid gap-x-5 md:grid-cols-2">
+        <div><label for="name" data-i="name" class="lbl">Your name</label><input id="name" name="name" autocomplete="name" required class="fld"></div>
+        <div><label for="phone" data-i="phone" class="lbl">Phone number</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="0712 345 678" required class="fld"></div>
+        <div><label for="zone" data-i="zone" class="lbl">Area</label>
+          <select id="zone" name="zone" required class="fld"><option value="" data-i="pick">Choose your area</option><option>Gachie</option><option>Rwaka</option><option>Runda</option><option>Westlands</option></select></div>
+        <div><label for="landmark" data-i="landmark" class="lbl">Estate, gate or nearby landmark</label><input id="landmark" name="landmark" placeholder="e.g. Runda Mhasibu, Gate B" required class="fld"></div>
+        <div><label for="date" data-i="date" class="lbl">Preferred delivery day (optional)</label><input id="date" name="date" type="date" class="fld"></div>
+        <div><label for="notes" data-i="notes" class="lbl">Anything else? (optional)</label><input id="notes" name="notes" class="fld"></div>
+      </div>
+      <div class="absolute -left-[9999px] h-0 overflow-hidden" aria-hidden="true"><label>Leave empty <input id="website" tabindex="-1" autocomplete="off"></label></div>
+      <label class="mut mt-6 flex items-start gap-3 text-sm font-normal">
+        <input type="checkbox" id="consent" class="mt-0.5 h-5 w-5 shrink-0 accent-brand">
+        <span><span data-i="consent">I agree that Stanleys Aqua Fresh may use my name, phone number and location only to quote and deliver my order.</span> <a href="privacy.html" class="font-semibold text-brand underline dark:text-sky-300" data-i="priv">Privacy notice</a></span>
+      </label>
+      <div id="err2" role="alert" class="mt-3 min-h-[1.25rem] text-sm font-semibold text-red-700 dark:text-red-300"></div>
+      <div class="flex flex-col-reverse gap-3 md:flex-row md:items-center md:justify-between">
+        <button type="button" id="back" data-i="back" class="btn border border-edge dark:border-line">Back</button>
+        <button type="submit" class="btn gold md:px-12"><span class="absolute inset-y-0 -left-1/3 w-1/4 animate-shine bg-white/50 motion-reduce:hidden" aria-hidden="true"></span><span data-i="send">Send enquiry on WhatsApp</span></button>
+      </div>
+      <p data-i="note" class="mut mt-3 text-center text-sm">This opens WhatsApp with your details filled in. Press send there to finish.</p>
+    </div>
+
+    <noscript><p class="mt-4 rounded-xl bg-amber-100 p-3 text-sm text-amber-900">JavaScript is off. Please <a class="font-bold underline" href="https://wa.me/254721796973">message us on WhatsApp</a> or call <a class="font-bold underline" href="tel:+254721796973">0721 796 973</a>.</p></noscript>
+  </form>
+
+  <!-- WHAT WE DELIVER -->
+  <section class="mb-16" aria-labelledby="prod">
+    <h2 id="prod" class="h2 rv">What we deliver</h2>
+    <p class="mut rv mt-2 max-w-2xl">Tell us what you need and we quote it. A clear price before you pay.</p>
+    <div class="mt-8 grid gap-5 md:grid-cols-3">
+      <article class="prod rv group"><div class="pic"><img src="img/boda.webp" width="220" height="186" loading="lazy" alt="Delivery rider with water jugs on a motorbike" class="h-full w-auto object-contain transition duration-500 group-hover:scale-105"></div>
+        <div class="p-5"><h3 class="font-display text-xl font-semibold">Refills to your gate</h3><p class="mut mt-1 text-sm">For homes and offices, delivered by rider.</p>
+          <ul class="mt-3 flex flex-wrap gap-1.5 text-xs font-bold"><li class="pill">500ml</li><li class="pill">1L</li><li class="pill">5L</li><li class="pill">10L</li><li class="pill">20L</li></ul></div></article>
+      <article class="prod rv group [transition-delay:.1s]"><div class="pic"><img src="img/truck.webp" width="325" height="175" loading="lazy" alt="Stanleys Aqua Fresh water bowser" class="h-full w-auto object-contain transition duration-500 group-hover:scale-105"></div>
+        <div class="p-5"><h3 class="font-display text-xl font-semibold">Bowser loads</h3><p class="mut mt-1 text-sm">Bulk water for homes, estates and businesses. Tell us the litres and we quote the load.</p></div></article>
+      <article class="prod rv group [transition-delay:.2s]"><div class="grid h-44 place-items-center overflow-hidden bg-deep"><img src="img/events.webp" width="287" height="100" loading="lazy" alt="Wedding rings, ruracio pot and graduation cap" class="w-4/5 transition duration-500 group-hover:scale-105"></div>
+        <div class="p-5"><h3 class="font-display text-xl font-semibold">Water for events</h3><p class="mut mt-1 text-sm">Weddings, ruracio, graduations and more. Share the date and guest count in your enquiry.</p></div></article>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="mb-16 rounded-[2rem] bg-gradient-to-br from-deep to-brand p-6 text-white sm:p-10" aria-labelledby="why">
+    <h2 id="why" class="h2 rv">A simple, clear way to order</h2>
+    <div class="mt-7 grid gap-6 md:grid-cols-3">
+      <div class="rv"><span class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><h3 class="text-lg font-bold">See the price first</h3><p class="mt-1 text-sm text-white/80">You get a clear quote before you pay anything.</p></div>
+      <div class="rv [transition-delay:.1s]"><span class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><h3 class="text-lg font-bold">Pay by M-Pesa Till</h3><p class="mt-1 text-sm text-white/80">Pay after you approve the quote. We send the Till number with it.</p></div>
+      <div class="rv [transition-delay:.2s]"><span class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><h3 class="text-lg font-bold">Our own delivery team</h3><p class="mt-1 text-sm text-white/80">Delivered by our riders and our bowser.</p></div>
+    </div>
+  </section>
+
+  <!-- AREAS -->
+  <section class="mb-16" aria-labelledby="areas">
+    <h2 id="areas" class="h2 rv">Where we deliver</h2>
+    <div class="mt-7 grid grid-cols-2 gap-4 md:grid-cols-4">
+      <button type="button" data-zone="Gachie" class="area rv"><span class="font-display text-xl font-semibold">Gachie</span><span class="mut mt-1 block text-sm">Order for Gachie &rarr;</span></button>
+      <button type="button" data-zone="Rwaka" class="area rv [transition-delay:.05s]"><span class="font-display text-xl font-semibold">Rwaka</span><span class="mut mt-1 block text-sm">Order for Rwaka &rarr;</span></button>
+      <button type="button" data-zone="Runda" class="area rv [transition-delay:.1s]"><span class="font-display text-xl font-semibold">Runda</span><span class="mut mt-1 block text-sm">Order for Runda &rarr;</span></button>
+      <button type="button" data-zone="Westlands" class="area rv [transition-delay:.15s]"><span class="font-display text-xl font-semibold">Westlands</span><span class="mut mt-1 block text-sm">Order for Westlands &rarr;</span></button>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="mx-auto mb-16 max-w-3xl" aria-labelledby="faq">
+    <h2 id="faq" class="h2 rv">Questions</h2>
+    <div class="mt-6 space-y-3">
+      <details class="q rv group"><summary class="qs">How do I order?<span class="plus" aria-hidden="true">+</span></summary><p class="mut mt-3 text-sm">Fill in the enquiry form. It opens WhatsApp with your details ready. We reply with a quote.</p></details>
+      <details class="q rv group"><summary class="qs">How do I pay?<span class="plus" aria-hidden="true">+</span></summary><p class="mut mt-3 text-sm">After you approve the quote, you pay by M-Pesa Till. We send the Till number with the quote.</p></details>
+      <details class="q rv group"><summary class="qs">What does delivery cost?<span class="plus" aria-hidden="true">+</span></summary><p class="mut mt-3 text-sm">It depends on your area and how much water you order. The delivery fee is shown in your quote.</p></details>
+      <details class="q rv group"><summary class="qs">Do I need my own jugs?<span class="plus" aria-hidden="true">+</span></summary><p class="mut mt-3 text-sm">Tell us in your enquiry what jugs you have. We confirm how refills will work in your quote.</p></details>
+      <details class="q rv group"><summary class="qs">Can you supply water for an event?<span class="plus" aria-hidden="true">+</span></summary><p class="mut mt-3 text-sm">Yes. Share the date, place and number of guests in the event field and we quote it.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="bg-deep px-5 py-10 text-sm text-white/80 sm:px-8">
+  <div class="mx-auto flex max-w-6xl flex-col gap-6 md:flex-row md:items-center md:justify-between">
+    <div><p class="font-display text-lg font-semibold text-white">Stanleys Aqua Fresh</p><p class="mt-1">Gachie &middot; Rwaka &middot; Runda &middot; Westlands</p></div>
+    <div class="flex flex-wrap gap-x-6 gap-y-2 font-semibold text-white"><a href="tel:+254721796973" data-track="call">0721 796 973</a><a href="tel:+254718949890" data-track="call">0718 949 890</a><a href="https://wa.me/254721796973" data-wa data-track="wa_click">WhatsApp</a><a href="privacy.html" data-i="priv">Privacy notice</a></div>
+  </div>
+  <p class="mx-auto mt-6 max-w-6xl border-t border-white/15 pt-5 text-xs">&copy; 2026 Stanleys Aqua Fresh. All rights reserved.</p>
+</footer>
+
+<!-- sticky mobile bar -->
+<div class="fixed inset-x-0 bottom-0 z-40 flex gap-2 border-t border-white/10 bg-deep/95 px-3 pt-2.5 backdrop-blur md:hidden" style="padding-bottom:calc(.65rem + env(safe-area-inset-bottom,0px))">
+  <a href="#quote" data-i="cta1" data-track="bar_quote" class="btn gold flex-1 !min-h-[48px]">Get a quote</a>
+  <a href="https://wa.me/254721796973" data-wa data-track="wa_click" class="btn flex-1 border border-white/30 text-white !min-h-[48px]">WhatsApp</a>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>

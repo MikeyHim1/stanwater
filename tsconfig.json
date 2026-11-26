@@ -1,0 +1,1 @@
+{ "compilerOptions": { "allowJs": true, "checkJs": true, "noEmit": true, "strict": true, "target": "ES2019", "lib": ["ES2019", "DOM", "DOM.Iterable"] }, "include": ["public/script.js"] }

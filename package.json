@@ -1,0 +1,10 @@
+{
+  "name": "stanleys-aqua-fresh",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js",
+    "check": "tsc -p tsconfig.json"
+  },
+  "devDependencies": { "typescript": "^5.4.0" }
+}
