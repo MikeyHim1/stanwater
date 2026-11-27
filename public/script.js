@@ -3,7 +3,7 @@
 
 // ===== CONFIG =====
 var WHATSAPP_NUMBER = "254721796973"; // international format, no "+". Confirm this number has WhatsApp.
-var SHEET_URL = "";                   // Google Apps Script web-app URL (see apps-script.gs). Empty = no logging.
+var SHEET_URL = "https://script.google.com/macros/s/AKfycbzRJtT2oU1QdGv2wtjZs20HktIjTclOEFzk3x2_gd31i5na7CrbkdbTfP2G5VBfBa_n/exec";                   // Google Apps Script web-app URL (see apps-script.gs). Empty = no logging.
 // ==================
 
 /** @type {Record<string, Record<string, string>>} */
@@ -37,7 +37,11 @@ function $(id) { return document.getElementById(id); }
 
 /** Privacy-friendly analytics hook: works if Plausible (or similar) is added to index.html. @param {string} name @param {Record<string,any>=} props */
 function track(name, props) {
-  try { var w = /** @type {any} */ (window); if (w.plausible) w.plausible(name, { props: props || {} }); } catch (e) { /* ignore */ }
+  try {
+    var w = /** @type {any} */ (window);
+    if (w.umami && w.umami.track) w.umami.track(name, props || {});
+    else if (w.plausible) w.plausible(name, { props: props || {} });
+  } catch (e) { /* ignore */ }
 }
 
 /** @param {number} n */
